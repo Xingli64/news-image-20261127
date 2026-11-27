@@ -1,3 +1,7 @@
+[![make.fun bounty](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
+[![entry rank](https://make.fun/badge/news-image-20261127/Xingli64/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![entry reward](https://make.fun/badge/news-image-20261127/Xingli64/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
+
 # 27 November 2026 — The World in One Day
 
 Entry for the make.fun bounty
